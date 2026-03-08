@@ -1,0 +1,6 @@
+fastapi[standard]
+python-dotenv
+pydantic
+google-genai
+streamlit
+requests
